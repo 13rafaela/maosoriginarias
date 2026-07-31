@@ -8,32 +8,20 @@ Produto
 {% block content %}
 
   
-<header>
-    <div class="logo-wrapper">
-        <img src="{% static 'maos_originarias/img/mo.png' %}" class="logo" alt="Logo">
-        <a href="{% url 'maos_originarias:home' %}" class="logo">Mãos Originárias</a>
-
-    </div>
-
-    <nav class="nav-links">
-        </nav>
-
-    <ul>
-
-        <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
-
-        <li><a href="">Comunidade</a></li>
-        <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
-
-        <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
-
-        <li><a href="{% url 'maos_originarias:login' %}">Login</a></li>
-
-        <li><a href="">Carrinho</a></li>
-
-    </ul>
-
-</header>
+    <header>
+        <div class="header-container">
+            <img src="{% static 'maos_originarias/img/mo.png' %}" alt="Logo Mãos Originárias" class="logo">
+            <a href="{% url 'maos_originarias:home' %}" class="logo">Mãos Originárias</a>
+            <nav class="nav-links">
+                <a href="#">Produtos</a>
+                <a href="#">Comunidade</a>
+                <a href="#">Artesãs</a>
+                <a href="#">Blog</a>
+                <a href="#" class="icon-link">👤</a>
+                <a href="#" class="icon-link">🛒</a>
+            </nav>
+        </div>
+    </header>
 
     <main class="product-container">
         <div class="product-images">

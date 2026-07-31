@@ -18,10 +18,10 @@ Home
 
     <ul>
 
-        <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
+        <li><a href="{% url 'maos_originarias:produto' %}">Produtos</a>
 
         <li><a href="">Comunidade</a></li>
-        <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
+        <a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
 
         <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
 
@@ -122,17 +122,11 @@ Home
 
             <div class="produto-card">
 
-                <a href="{% url 'maos_originarias:produto' %}">
-                    <img src="{% static produto.imagem %}" alt="{{ produto.nome }}">
-                </a>
+                <img src="{% static produto.imagem %}" alt="{{ produto.nome }}">
 
                 <p class="categoria">{{ produto.categoria }}</p>
 
-                <h3>
-                    <a href="{% url 'maos_originarias:produto' %}">
-                        {{ produto.nome }}
-                    </a>
-                </h3>
+                <h3>{{ produto.nome }}</h3>
 
                 <p class="preco">{{ produto.preco }}</p>
 
@@ -147,7 +141,7 @@ Home
     {% endif %}
 
 </div>
-
+</div>
 
 
     <section class="blog-section">
