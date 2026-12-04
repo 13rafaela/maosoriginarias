@@ -7,29 +7,21 @@ Home
 
 {% block content %}
 
-<header>
-    <div class="logo-wrapper">
+ <div class="logo-wrapper">
         <img src="{% static 'maos_originarias/img/mo.png' %}" class="logo" alt="Logo">
         <h1>Mãos Originárias</h1>
     </div>
 
     <nav class="nav-links">
-        </nav>
-
-    <ul>
-
-        <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
-
-        <li><a href="">Comunidade</a></li>
-        <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
-
-        <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
-
-        <li><a href="{% url 'maos_originarias:login' %}">Login</a></li>
-
-        <li><a href="">Carrinho</a></li>
-
-    </ul>
+        <ul>
+            <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
+            <li><a href="">Comunidade</a></li>
+            <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
+            <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
+            <li><a href="{% url 'maos_originarias:login' %}">Login</a></li>
+            <li><a href="">Carrinho</a></li>
+        </ul>
+    </nav>
 
 </header>
 
@@ -39,15 +31,20 @@ Home
 
 
     <div class="banner">
-            <img src="{% static 'maos_originarias/img/imagem.png' %}" style="width: 100%; height: auto; display: block;"> 
 
-        <div class="texto-banner">
-            <h2>Artesanato Indígena da Aldeia </h2>
-            <h2>Potiguara Ibirapi de Lagoa Grande</h2>
-            <h3>CEARÁ-MIRIM/RN</h3>
-            <h3>Descubra peças únicas produzidas com alma, sabedoria e matérias-primas naturais.</h3>
-        </div>
+    <img
+        src="{% static 'maos_originarias/img/imagem.png' %}"
+        alt="Artesanato indígena Potiguara"
+    >
+
+    <div class="texto-banner">
+        <h2>Artesanato Indígena da Aldeia</h2>
+        <h2>Potiguara Ibirapi de Lagoa Grande</h2>
+        <h3>CEARÁ-MIRIM/RN</h3>
+        <h3>Descubra peças únicas produzidas com alma, sabedoria e matérias-primas naturais.</h3>
     </div>
+
+</div>
 
 
     <div class="categorias-faixa">

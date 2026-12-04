@@ -1704,3 +1704,770 @@ nav ul li a:hover{
         font-size: 24px;
     }
 }
+
+
+
+/* =========================================================
+   RESPONSIVIDADE GERAL — MÃOS ORIGINÁRIAS
+   Regras complementares para celular, tablet e telas médias.
+   Mantém as regras originais acima.
+   ========================================================= */
+
+/* Evita rolagem horizontal e limita imagens */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Telas médias: tablets e notebooks menores */
+@media (max-width: 1024px) {
+    header {
+        padding: 20px 25px;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    header ul,
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .destaques-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 20px 25px;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-container {
+        gap: 25px;
+    }
+
+    .main-img {
+        height: 420px;
+    }
+
+    .rec-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .texto-banner {
+        left: 30px;
+        right: 25px;
+    }
+
+    .texto-banner h2 {
+        font-size: clamp(28px, 5vw, 44px);
+    }
+
+    .texto-banner p {
+        font-size: 17px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+    header {
+        padding: 18px 16px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1,
+    .logo-wrapper h1 {
+        font-size: 23px;
+    }
+
+    header ul,
+    nav ul,
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    header ul a,
+    nav ul a,
+    .nav-links a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .categorias-faixa {
+        padding: 25px 16px;
+    }
+
+    .titulo-categorias,
+    .titulo-secao {
+        font-size: 25px;
+        max-width: 100%;
+    }
+
+    .categorias-container {
+        gap: 18px;
+    }
+
+    .categoria-item {
+        min-width: 125px;
+    }
+
+    .categoria-item img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .destaques-top {
+        padding: 0 16px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .destaques-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .produto-card img {
+        height: 190px;
+    }
+
+    .blog-section {
+        padding: 45px 16px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .blog-card img {
+        height: 210px;
+    }
+
+    .texto-banner {
+        left: 18px;
+        right: 18px;
+        text-align: center;
+    }
+
+    .texto-banner h2 {
+        font-size: clamp(22px, 6vw, 34px);
+    }
+
+    .texto-banner p {
+        font-size: 14px;
+    }
+
+    .avaliacoes {
+        padding: 30px 16px;
+    }
+
+    .cards {
+        gap: 14px;
+    }
+
+    .card-avaliacao {
+        width: 100%;
+        margin: 0;
+    }
+
+    .footer {
+        padding: 30px 20px;
+        gap: 24px;
+    }
+
+    .footer-col,
+    .footer-column {
+        min-width: 100%;
+    }
+
+    .newsletter {
+        width: 100%;
+        max-width: none;
+    }
+
+    .newsletter-form,
+    .newsletter-box {
+        width: 100%;
+    }
+
+    .login-container {
+        padding: 25px 14px;
+    }
+
+    .login-card {
+        padding: 30px 20px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        margin: 25px auto;
+        padding: 0 16px;
+    }
+
+    .product-images,
+    .product-details {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-img {
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .thumb {
+        height: 70px;
+    }
+
+    .product-title {
+        font-size: 27px;
+    }
+
+    .action-row {
+        flex-wrap: wrap;
+    }
+
+    .btn-add {
+        min-width: 0;
+    }
+
+    .artesa-card {
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .description-section,
+    .recommendations {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .rec-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .rec-img {
+        height: 190px;
+    }
+
+    .perfil-artesao,
+    .historia,
+    .especialidades,
+    .produtos {
+        padding: 40px 6%;
+    }
+
+    .cabecalho {
+        gap: 25px;
+        text-align: center;
+    }
+
+    .cabecalho img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .info {
+        min-width: 0;
+    }
+
+    .info h1 {
+        font-size: 32px;
+    }
+
+    .historia h2,
+    .especialidades h2,
+    .produtos h2,
+    .contato h2 {
+        font-size: 27px;
+    }
+
+    .lista {
+        justify-content: center;
+    }
+
+    .item {
+        padding: 15px 20px;
+    }
+
+    .contato {
+        padding: 45px 16px;
+    }
+
+    .banner-catalogo {
+        padding: 65px 16px;
+    }
+
+    .banner-catalogo h2 {
+        font-size: 34px;
+    }
+
+    .banner-catalogo p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .pesquisa {
+        padding: 25px 16px;
+        flex-wrap: wrap;
+    }
+
+    .pesquisa input {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .pesquisa button {
+        width: auto;
+    }
+
+    .catalogo {
+        width: calc(100% - 32px);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .produto img {
+        height: 190px;
+    }
+
+    .produto h3 {
+        font-size: 18px;
+    }
+
+    footer {
+        padding: 40px 20px 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* Celulares estreitos */
+@media (max-width: 480px) {
+    .destaques-grid,
+    .catalogo,
+    .rec-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .produto-card img,
+    .produto img,
+    .rec-img {
+        height: 230px;
+    }
+
+    .categoria-item img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .titulo-categorias,
+    .titulo-secao {
+        font-size: 21px;
+        padding: 10px 16px;
+    }
+
+    .texto-banner {
+        left: 12px;
+        right: 12px;
+    }
+
+    .texto-banner h2 {
+        font-size: 22px;
+        margin-bottom: 6px;
+    }
+
+    .texto-banner p {
+        font-size: 12px;
+    }
+
+    .login-card {
+        padding: 25px 16px;
+    }
+
+    .product-title {
+        font-size: 24px;
+    }
+
+    .current-price {
+        font-size: 24px;
+    }
+
+    .thumb {
+        height: 58px;
+    }
+
+    .artesa-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .paginacao {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+        border-radius: 4px;
+    }
+
+    .newsletter-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .newsletter-box input,
+    .newsletter-box button {
+        width: 100%;
+        border-radius: 4px;
+    }
+}
+
+/* Reduz animações para quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+/* CORREÇÃO DO CABEÇALHO E BANNER NO CELULAR */
+@media (max-width: 768px) {
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px 10px;
+        width: 100%;
+        position: relative;
+    }
+
+    header .logo-wrapper {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    header ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        padding: 0;
+    }
+
+    header ul li {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .banner {
+        position: relative;
+        width: 100%;
+        min-height: 280px;
+        overflow: hidden;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .texto-banner {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: calc(100% - 30px);
+        text-align: center;
+        padding: 10px;
+    }
+
+    .texto-banner h2 {
+        font-size: 26px;
+        line-height: 1.3;
+        margin-bottom: 10px;
+    }
+
+    .texto-banner p {
+        font-size: 16px;
+        line-height: 1.5;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    header ul {
+        gap: 10px;
+    }
+
+    header ul li {
+        font-size: 13px;
+    }
+
+    .texto-banner h2 {
+        font-size: 22px;
+    }
+
+    .texto-banner p {
+        font-size: 14px;
+    }
+}
+/* =================================
+   CABEÇALHO DA PÁGINA INICIAL
+================================= */
+
+.site-header {
+    width: 100%;
+    padding: 20px 4%;
+    background: #FFF8F4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 10;
+}
+
+.site-header .logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.site-header img.logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin: 0;
+}
+
+.site-header h1 {
+    font-size: 28px;
+    color: brown;
+    margin: 0;
+}
+
+.site-header .nav-links {
+    display: block;
+}
+
+.site-header .nav-links ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header .nav-links a {
+    color: #4B3621;
+    text-decoration: none;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+/* =================================
+   BANNER
+================================= */
+
+.banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner > img {
+    display: block;
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+}
+
+.banner .texto-banner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    text-shadow: 2px 3px 8px #000;
+}
+
+.banner .texto-banner h2 {
+    font-size: clamp(24px, 4vw, 42px);
+    line-height: 1.25;
+    margin-bottom: 8px;
+}
+
+.banner .texto-banner h3 {
+    font-size: clamp(16px, 2.5vw, 23px);
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* =================================
+   AJUSTES PARA CELULAR
+================================= */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        padding: 18px 10px;
+        gap: 18px;
+    }
+
+    .site-header h1 {
+        font-size: 23px;
+    }
+
+    .site-header .nav-links {
+        width: 100%;
+    }
+
+    .site-header .nav-links ul {
+        justify-content: center;
+        gap: 12px 16px;
+    }
+
+    .site-header .nav-links a {
+        font-size: 14px;
+    }
+
+    .banner > img {
+        height: 350px;
+    }
+
+    .banner .texto-banner {
+        padding: 15px;
+    }
+
+    .banner .texto-banner h2 {
+        font-size: 23px;
+    }
+
+    .banner .texto-banner h3 {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .site-header h1 {
+        font-size: 20px;
+    }
+
+    .site-header .nav-links ul {
+        gap: 10px;
+    }
+
+    .site-header .nav-links a {
+        font-size: 12px;
+    }
+
+    .banner > img {
+        height: 320px;
+    }
+
+    .banner .texto-banner h2 {
+        font-size: 20px;
+    }
+
+    .banner .texto-banner h3 {
+        font-size: 14px;
+    }
+}
+/* CENTRALIZAR TEXTO DO BANNER NO CELULAR */
+@media (max-width: 768px) {
+
+    .banner {
+        position: relative;
+        width: 100%;
+    }
+
+    .banner .texto-banner {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        transform: none !important;
+
+        width: 100% !important;
+        padding: 15px !important;
+
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center !important;
+        align-items: center !important;
+
+        text-align: center !important;
+    }
+
+    .banner .texto-banner h2,
+    .banner .texto-banner h3 {
+        width: 100%;
+        text-align: center !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
