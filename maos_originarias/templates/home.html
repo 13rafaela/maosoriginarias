@@ -1,32 +1,13 @@
+
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}
-Home
+{% block title %}Início - Mãos Originárias{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'maos_originarias/css/home.css' %}">
 {% endblock %}
-
 {% block content %}
-
- <div class="logo-wrapper">
-        <img src="{% static 'maos_originarias/img/mo.png' %}" class="logo" alt="Logo">
-        <h1>Mãos Originárias</h1>
-    </div>
-
-    <nav class="nav-links">
-        <ul>
-            <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
-            <li><a href="">Comunidade</a></li>
-            <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
-            <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
-            <li><a href="{% url 'maos_originarias:login' %}">Login</a></li>
-            <li><a href="">Carrinho</a></li>
-        </ul>
-    </nav>
-
-</header>
-
-
-
 <main>
 
 
@@ -38,10 +19,10 @@ Home
     >
 
     <div class="texto-banner">
-        <h2>Artesanato Indígena da Aldeia</h2>
-        <h2>Potiguara Ibirapi de Lagoa Grande</h2>
-        <h3>CEARÁ-MIRIM/RN</h3>
-        <h3>Descubra peças únicas produzidas com alma, sabedoria e matérias-primas naturais.</h3>
+        <h2>Artesanato Indígena da Aldeia
+        Potiguara Ibirapi de Lagoa Grande
+        CEARÁ-MIRIM/RN
+        Descubra peças únicas produzidas com alma, sabedoria e matérias-primas naturais.</h2>
     </div>
 
 </div>
@@ -252,38 +233,4 @@ Home
 
 </section>
 
-
-
-<footer class="footer">
-
-    <div class="footer-col">
-        <h2>Mãos Originárias</h2>
-        <p>Resgatando saberes ancestrais e gerando impacto socioambiental positivo através do artesanato indígena brasileiro.
-        </p>
-
-        <div class="social">
-            <a href="#">Compartilhar site</a> |
-            <a href="#">E-mail</a>
-        </div>
-    </div>
-
-    <div class="footer-col">
-        <h3>Links Rápidos</h3>
-        <ul>
-            <li>Sobre nós</li>
-            <li>Nossos Parceiros</li>
-            <li>Relatório de Impacto</li>
-            <li>Termos de Uso</li>
-        </ul>
-    </div>
-
-    <div class="footer-col">
-        <h3>Atendimento</h3>
-        <ul>
-            <li>Políticas de Troca</li>
-            <li>Envio e Entrega</li>
-        <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
-            <li>Dúvidas Frequentes</li>
-        </ul>
-    </div>
 {% endblock %}

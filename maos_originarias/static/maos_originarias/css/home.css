@@ -1,0 +1,485 @@
+
+/* =========================================
+   HOME - MÃOS ORIGINÁRIAS
+========================================= */
+
+.home-container,
+.home-section {
+    width: 100%;
+    max-width: 100%;
+}
+
+.home-container img,
+.home-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   BANNER
+========================================= */
+
+.banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    right: 4%;
+    transform: translateY(-50%);
+    color: white;
+    text-shadow: 2px 3px 8px black;
+}
+
+.texto-banner h2 {
+    font-size: clamp(18px, 3vw, 38px);
+    margin-bottom: 10px;
+}
+
+.texto-banner p {
+    font-size: clamp(12px, 1.5vw, 18px);
+    max-width: 500px;
+    line-height: 1.4;
+}
+
+/* =========================================
+   CATEGORIAS
+========================================= */
+
+.categorias-faixa {
+    background-color: #F9F3EE;
+    width: 100%;
+    max-width: 1200px;
+    padding: 30px 3%;
+    margin: 0 auto 20px;
+}
+
+.titulo-categorias {
+    color: #2c2523;
+    font-size: clamp(21px, 2.7vw, 32px);
+    font-weight: 500;
+    display: inline-block;
+    border-bottom: 3px solid #f3a673;
+    padding-bottom: 8px;
+    margin-bottom: 30px;
+}
+
+.categorias-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categoria-item {
+    text-align: center;
+    flex: 1 1 140px;
+    min-width: 0;
+}
+
+.categoria-item img {
+    width: clamp(80px, 12vw, 150px);
+    height: clamp(80px, 12vw, 150px);
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.categoria-texto a {
+    color: #57423E;
+    font-weight: 600;
+    font-size: clamp(12px, 1.3vw, 16px);
+}
+
+.categoria-texto a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   TÍTULOS DAS SEÇÕES
+========================================= */
+
+.titulo-secao {
+    color: black;
+    font-size: clamp(19px, 2.8vw, 34px);
+    text-align: center;
+    border: 4px double #c77c48;
+    border-radius: 12px;
+    background-color: #FFF8F4;
+    display: table;
+    max-width: 92%;
+    margin: 50px auto 30px;
+    padding: 12px clamp(12px, 3vw, 35px);
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* =========================================
+   DESTAQUES
+========================================= */
+
+.destaques-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(10px, 1.5vw, 20px);
+    padding: 20px 3%;
+}
+
+.produto-card {
+    text-align: left;
+    min-width: 0;
+}
+
+.produto-card img {
+    width: 100%;
+    height: clamp(130px, 20vw, 260px);
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.categoria {
+    font-size: 12px;
+    color: #57423E;
+    margin-top: 10px;
+}
+
+.produto-card h3 {
+    font-size: clamp(13px, 1.3vw, 16px);
+    margin: 5px 0;
+}
+
+.preco {
+    color: #b23a2f;
+    font-weight: bold;
+    font-size: clamp(12px, 1.2vw, 16px);
+}
+
+.destaques-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 3%;
+    align-items: center;
+    gap: 10px;
+}
+
+.destaques-top a {
+    color: #b23a2f;
+    font-weight: 600;
+    font-size: clamp(12px, 1.2vw, 16px);
+}
+
+/* =========================================
+   BLOG
+========================================= */
+
+.blog-section {
+    background-color: #f7f1eb;
+    padding: clamp(25px, 5vw, 80px) 3%;
+}
+
+.blog-descricao {
+    text-align: center;
+    color: #6f625d;
+    max-width: 600px;
+    margin: 15px auto 50px;
+    font-size: clamp(12px, 1.3vw, 16px);
+    line-height: 1.6;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(10px, 2vw, 25px);
+}
+
+.blog-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    min-width: 0;
+}
+
+.blog-card img {
+    width: 100%;
+    height: clamp(130px, 17vw, 220px);
+    object-fit: cover;
+}
+
+.blog-conteudo {
+    padding: clamp(12px, 2vw, 22px);
+}
+
+.blog-categoria {
+    color: #9b6b43;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.blog-card h3 {
+    color: #3f312c;
+    margin-bottom: 12px;
+    font-size: clamp(14px, 1.5vw, 19px);
+}
+
+.blog-card p {
+    color: #6b5e59;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: clamp(12px, 1.2vw, 16px);
+}
+
+.blog-card a {
+    color: #8b1e0f;
+    font-weight: bold;
+    font-size: clamp(12px, 1.2vw, 15px);
+}
+
+/* =========================================
+   AVALIAÇÕES
+========================================= */
+
+.avaliacoes {
+    padding: clamp(20px, 4vw, 40px);
+    text-align: center;
+}
+
+.avaliacoes h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+    font-size: clamp(19px, 2.5vw, 30px);
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card-avaliacao {
+    background: #f7f1eb;
+    margin: 15px auto;
+    padding: clamp(15px, 2vw, 20px);
+    flex: 1 1 280px;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+    font-size: clamp(12px, 1.2vw, 16px);
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.usuario img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.footer {
+    width: 100%;
+    background-color: #40352f;
+    color: #fff8f4;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: clamp(12px, 3vw, 50px);
+
+    padding: clamp(20px, 4vw, 55px) 5%;
+    margin-top: 60px;
+}
+
+.footer-col {
+    min-width: 0;
+}
+
+.footer-col h2 {
+    font-family: "Georgia", serif;
+    font-size: clamp(17px, 2vw, 26px);
+    margin-bottom: 18px;
+    color: #f2d7bd;
+}
+
+.footer-col h3 {
+    font-size: clamp(13px, 1.5vw, 18px);
+    margin-bottom: 20px;
+    color: #f2d7bd;
+}
+
+.footer-col p {
+    font-size: clamp(11px, 1.2vw, 14px);
+    line-height: 1.8;
+    max-width: 380px;
+    color: #eee2d8;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 13px;
+    font-size: clamp(10px, 1.2vw, 14px);
+    color: #eee2d8;
+}
+
+.footer-col a {
+    color: #eee2d8;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: #e5b98f;
+}
+
+.social {
+    margin-top: 22px;
+    font-size: clamp(11px, 1.2vw, 14px);
+}
+
+.social a {
+    color: #f2d7bd;
+}
+
+.social a:hover {
+    color: #ffffff;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .destaques-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .texto-banner h2 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .texto-banner p {
+        font-size: 10px;
+        line-height: 1.3;
+    }
+
+    .categorias-faixa {
+        padding: 25px 4%;
+    }
+
+    .categorias-container {
+        gap: 20px 10px;
+    }
+
+    .categoria-item {
+        flex: 1 1 110px;
+    }
+
+    .titulo-secao {
+        margin: 35px auto 20px;
+        font-size: 19px;
+    }
+
+    .destaques-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 15px 4%;
+    }
+
+    .produto-card img {
+        height: 160px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-descricao {
+        margin-bottom: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-avaliacao {
+        width: 100%;
+        margin: 5px auto;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 6%;
+    }
+}
+
+/* =========================================
+   CELULARES MUITO PEQUENOS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .texto-banner h2 {
+        font-size: 13px;
+    }
+
+    .texto-banner p {
+        font-size: 9px;
+    }
+
+    .produto-card img {
+        height: 125px;
+    }
+
+    .categoria-item {
+        flex: 1 1 100px;
+    }
+}

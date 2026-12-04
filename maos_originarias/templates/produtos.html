@@ -1,36 +1,15 @@
+
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}
-Produtos
+{% block title %}Catalogo de Produtos - Mãos Originárias{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'maos_originarias/css/produtos.css' %}">
 {% endblock %}
-
 {% block content %}
-<header>
-    <div class="logo-wrapper">
-        <img src="{% static 'maos_originarias/img/mo.png' %}" class="logo" alt="Logo">
-        <h1>Mãos Originárias</h1>
-    </div>
 
-    <nav class="nav-links">
-        </nav>
 
-    <ul>
-
-        <li><a href="{% url 'maos_originarias:produtos' %}">Produtos</a></li>
-
-        <li><a href="">Comunidade</a></li>
-        <li><a href="{% url 'maos_originarias:artesas' %}">Artesãs</a></li>
-
-        <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
-
-        <li><a href="{% url 'maos_originarias:login' %}">Login</a></li>
-
-        <li><a href="">Carrinho</a></li>
-
-    </ul>
-
-</header>
 
     <!-- BANNER -->
 
@@ -257,45 +236,4 @@ Produtos
         <a href="#">Próxima →</a>
 
     </section>
-
-    <!-- FOOTER -->
-
-      <footer>
-        <div class="footer-container">
-            <div class="footer-brand">
-                <div class="footer-logo">Mãos Originárias</div>
-                <div class="footer-text">Resgatando saberes, tecendo o futuro através do comércio justo e ético com povos originários.</div>
-            </div>
-            <div>
-                <div class="footer-heading">Explore</div>
-                <ul class="footer-links">
-                    <li>Sobre Nós</li>
-                    <li>Nossa Missão</li>
-                    <li>Artesãos</li>
-                </ul>
-            </div>
-            <div>
-                <div class="footer-heading">Ajuda</div>
-                <ul class="footer-links">
-                    <li>Políticas de Troca</li>
-                    <li>Envio e Entrega</li>
-                    <li>Contatos</li>
-                </ul>
-            </div>
-            <div>
-                <div class="footer-heading">Newsletter</div>
-                <div class="footer-text">Receba histórias e lançamentos exclusivos.</div>
-                <div class="newsletter-box">
-                    <input type="email" class="newsletter-input" placeholder="Seu e-mail">
-                    <button class="newsletter-btn">&gt;</button>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">
-            © 2026 Mãos Originárias. Resgatando saberes, tecendo o futuro.
-        </div>
-    </footer>
-
-</body>
-</html>
 {% endblock %}

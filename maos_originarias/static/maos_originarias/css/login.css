@@ -1,0 +1,302 @@
+
+/* =========================================
+   LOGIN
+========================================= */
+
+body {
+    background-color: #F5EFEB;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > header {
+    flex-shrink: 0;
+}
+
+body > footer {
+    flex-shrink: 0;
+}
+/* CONTAINER */
+
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* CARTÃO */
+
+.login-card {
+    background-color: #FFFFFF;
+    padding: 40px 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* MARCA */
+
+.brand-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.brand-logo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+    margin-bottom: 12px;
+    display: block;
+    object-fit: contain;
+}
+
+.logo-title {
+    color: #5C1D11;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #7A6F6B;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+}
+
+/* GOOGLE */
+
+.btn-google {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #E0D7D3;
+    background-color: #FFF;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: #333;
+}
+
+/* DIVISOR */
+
+.divider {
+    margin: 20px 0;
+    position: relative;
+    text-align: center;
+}
+
+.divider::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: #E5DDD9;
+    z-index: 1;
+}
+
+.divider span {
+    background-color: #FFF;
+    padding: 0 10px;
+    font-size: 0.7rem;
+    color: #A39691;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 1px;
+}
+
+/* CAMPOS */
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.8rem;
+    color: #4A3E3A;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E5DDD9;
+    border-radius: 4px;
+    background-color: #FFFBF9;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-password {
+    font-size: 0.75rem;
+    color: #5C1D11;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #7A6F6B;
+}
+
+/* MANTER CONECTADO */
+
+.keep-connected {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 0.8rem;
+    color: #615551;
+}
+
+/* BOTÃO ENTRAR */
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #5C1D11;
+    color: #FFF;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #45140B;
+}
+
+/* CADASTRO */
+
+.signup-text {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #615551;
+}
+
+.signup-text a {
+    color: #5C1D11;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer {
+    width: 100%;
+    background-color: #40352f;
+    color: #fff8f4;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+
+    padding: 55px 8%;
+    margin-top: 60px;
+}
+
+.footer-col h2 {
+    font-family: "Georgia", serif;
+    font-size: 26px;
+    margin-bottom: 18px;
+    color: #f2d7bd;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #f2d7bd;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 380px;
+    color: #eee2d8;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 13px;
+    font-size: 14px;
+    color: #eee2d8;
+}
+
+.footer-col a {
+    color: #eee2d8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: #e5b98f;
+}
+
+.social {
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.social a {
+    color: #f2d7bd;
+}
+
+.social a:hover {
+    color: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 25px;
+        text-align: center;
+    }
+
+    .footer-col p {
+        margin: 0 auto;
+    }
+}
+

@@ -1,8 +1,11 @@
+
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}
-Login
+{% block title %}Login - Mãos Originárias{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'maos_originarias/css/login.css' %}">
 {% endblock %}
 
 {% block content %}
@@ -55,35 +58,5 @@ Login
             <p class="signup-text">Não tem uma conta? <a href="#">Cadastre-se</a></p>
         </div>
     </main>
-
-    <footer class="footer">
-        <div class="footer-column brand-info">
-            <h3>Mãos Originárias</h3>
-            <p>© 2026 Mãos Originárias.<br>Resgatando saberes, tecendo o futuro.</p>
-        </div>
-        
-        <div class="footer-column">
-            <h4>Sobre</h4>
-            <a href="#">Sobre Nós</a>
-            <a href="#">Artesãs</a>
-            <a href="#">Blog</a>
-        </div>
-
-        <div class="footer-column">
-            <h4>Ajuda</h4>
-            <a href="#">Políticas de Troca</a>
-            <a href="#">Envio e Entrega</a>
-            <a href="#">Contatos</a>
-        </div>
-
-        <div class="footer-column newsletter">
-            <h4>Newsletter</h4>
-            <p>Receba histórias e novidades das comunidades.</p>
-            <div class="newsletter-form">
-                <input type="email" placeholder="Seu e-mail">
-                <button type="button">➔</button>
-            </div>
-        </div>
-    </footer>
 
 {% endblock %}

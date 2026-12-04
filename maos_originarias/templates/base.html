@@ -1,18 +1,95 @@
+
 {% load static %}
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>{% block title %}{% endblock %}</title>
+    <title>{% block title %}Mãos Originárias{% endblock %}</title>
 
-    <link rel="icon" type="image/x-icon" href="{% static 'maos_originarias/img/favicon.png' %}">
+    <link rel="icon" href="{% static 'maos_originarias/img/favicon.png' %}">
     <link rel="stylesheet" href="{% static 'maos_originarias/css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    {% block extra_css %}{% endblock %}
 </head>
+
 <body>
+
+<header>
+    <div class="logo-wrapper">
+        <img src="{% static 'maos_originarias/img/mo.png' %}" class="logo" alt="Logo">
+        <h1>Mãos Originárias</h1>
+    </div>
+
+    <nav class="nav-links">
+        <ul>
+            <li>
+                <a href="/" title="Início">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Início</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/artesas/" title="Artesãs">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Artesãs</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/produtos/" title="Produtos">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Produtos</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/login/" title="Login">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Login</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
 
 {% block content %}
 {% endblock %}
+
+<footer class="footer">
+    <div class="footer-col">
+        <h2>Mãos Originárias</h2>
+        <p>Resgatando saberes ancestrais e gerando impacto socioambiental positivo através do artesanato indígena brasileiro.</p>
+
+        <div class="social">
+            <a href="#">Compartilhar site</a> |
+            <a href="#">E-mail</a>
+        </div>
+    </div>
+
+    <div class="footer-col">
+        <h3>Links Rápidos</h3>
+        <ul>
+            <li>Sobre nós</li>
+            <li>Nossos Parceiros</li>
+            <li>Relatório de Impacto</li>
+            <li>Termos de Uso</li>
+        </ul>
+    </div>
+
+    <div class="footer-col">
+        <h3>Atendimento</h3>
+        <ul>
+            <li>Políticas de Troca</li>
+            <li>Envio e Entrega</li>
+            <li><a href="https://wa.me/558494260992" target="_blank">Contato</a></li>
+            <li>Dúvidas Frequentes</li>
+        </ul>
+    </div>
+</footer>
 
 </body>
 </html>
